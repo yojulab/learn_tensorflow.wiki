@@ -1,1 +1,0 @@
-- dataset : https://github.com/yojulab/learn_tensorflow/blob/main/codes/datasets/Dataset_if.ipynb
